@@ -6,7 +6,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-In%20progress-yellow)
 ![License](https://img.shields.io/badge/Code%20License-MIT-green)
-                       
+                                                  
 ---
 
 ## About this repository
